@@ -2,7 +2,7 @@
   $server="localhost";
   $user="root";
   $mdp="";
-  $bd="exercice";
+  $bd="gestion_etudiants";
 $connexion=mysqli_connect($server,$user,$mdp,$bd);
 if ($connexion){
 echo "Erreur de connexion";
